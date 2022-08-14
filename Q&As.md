@@ -14,6 +14,14 @@ Q： How to get the acquisition function? By sampling or analytical calculation?
 
 A: 
 
+
+
 # Optimize Method
 
 Q: What is the difference between UCB and EI?
+
+A: 
+* UCB: a linear combination of mean and variance
+* EI: increase expectation
+
+Both of them can be calculated analytically. 
